@@ -44,7 +44,7 @@ Start narrower.
 ## Competition
 * Panopto (lecture search via keywords)
 * ChatGPT
-* ElevenLabs
+* TwelveLabs
 Pros: competition validates demand. 
 Cons: You must explain why your product is better.
 
