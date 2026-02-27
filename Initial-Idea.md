@@ -2,6 +2,13 @@
 ## Pain point: 
 Students spend hours sifting through old lecture videos to find information related to homework assignments and exams that they would normally not find online or using ChatGPT. Lecture AI makes it easy by implementing RAG search, allowing students to query for exact videos and timestamps that is relevant to the question. For example, "Where did prof x talk about the exam?"
 
+## TLDR:
+* Student might not watch lectures at all. Pain point not acute enough.
+* Students won't pay.
+* Kinda solved already. Need to be 10x better.
+* Feature, not a company.
+* Need access to lecture videos, LMS integration + permission is annoying.
+
 ## Is This a Real Problem?
 Counter argument to the pain point: Are students actually doing this, or are they just not rewatching lectures at all?
 * Rely on slides, summaries, ChatGPT, friends notes.
