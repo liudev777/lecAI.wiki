@@ -1,4 +1,4 @@
-# Product Validation
+# What makes a good idea
 
 ## Mistakes:
 * Solution in search of a problem (SISP). Must be real problem that people care about.
@@ -27,3 +27,9 @@
 ## Coming up with startup ideas:
 * Come up with them organically as opposed to sitting down and brainstorming.
 * Start with what your team is good at (teams expertise).
+* Start with problem personally encountered. (Ideally one that you are in an unusual position to see. Ex: amazon but for veterans to order supplies. You have to be close to a veteran to see this problem).
+* Things you personally wish existed.
+* Things in the world that has changed recently.
+* New variants on successful companies.
+* Talk to people and ask what problems they have.
+
