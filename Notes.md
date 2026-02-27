@@ -3,7 +3,7 @@
 ## Mistakes:
 * Solution in search of a problem (SISP). Must be real problem that people care about.
 * Tarpit idea. Widespread problems that seem easily solvable with startup. But structural reason why it's very difficult to solve.
-* figure out who has done this before and talk to them. Why they haven't been able to solve it yet.
+  * figure out who has done this before and talk to them. Why they haven't been able to solve it yet.
 * Jumping into first idea without thinking about if it would make a good business.
 * Sit around waiting for the perfect idea.
 
