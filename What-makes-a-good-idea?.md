@@ -1,5 +1,3 @@
-# What makes a good idea
-
 ## Mistakes:
 * Solution in search of a problem (SISP). Must be real problem that people care about.
 * Tarpit idea. Widespread problems that seem easily solvable with startup. But structural reason why it's very difficult to solve.
